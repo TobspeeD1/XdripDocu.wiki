@@ -1,0 +1,11 @@
+Welcome to the XdripDocu wiki!
+
+Hello guys,
+
+i want to show you how i configured my Xdrip+ so that it works well and without connection problems.
+
+Hardware i use:
+Dexcom G6
+Nightscout hosted at ns.10be.de 
+Huawei P10 with Android 8.0.0 and Emui Version 8.0.0
+Security Patch Google 05.12.2018
